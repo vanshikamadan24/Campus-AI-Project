@@ -1,0 +1,34 @@
+# ── LLM & Agent ──────────────────────────────────────────────────────────────
+langchain==0.3.25
+langchain-core==0.3.65
+langchain-openai==0.3.22
+langchain-text-splitters==0.3.8
+langgraph==0.4.8
+langgraph-checkpoint==2.0.26
+openai==1.86.0
+
+# ── MCP ───────────────────────────────────────────────────────────────────────
+fastmcp==2.5.1                   # server-side: @mcp.tool() decorators + HTTP transport
+langchain-mcp-adapters==0.3.0    # client-side: MultiServerMCPClient + load_mcp_tools()
+
+# ── FastAPI backend ───────────────────────────────────────────────────────────
+fastapi==0.115.12
+uvicorn[standard]==0.34.3
+python-multipart==0.0.20  # required for UploadFile / File() in FastAPI
+
+# ── PDF extraction ────────────────────────────────────────────────────────────
+pymupdf==1.26.1           # import fitz — best layout handling for syllabi
+
+# ── Database ──────────────────────────────────────────────────────────────────
+sqlalchemy==2.0.41
+psycopg2-binary==2.9.10   # PostgreSQL driver (binary = no libpq build needed)
+alembic==1.16.1           # schema migrations
+
+# ── Env & config ──────────────────────────────────────────────────────────────
+python-dotenv==1.1.0
+pydantic==2.11.5
+pydantic-settings==2.9.1
+
+# ── HTTP (used by fastmcp client internally) ──────────────────────────────────
+httpx==0.28.1
+httpx-sse==0.4.0
